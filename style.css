@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 0 auto;
+    padding: 10px;
+    max-width: 880px;
+}
+a{
+    text-decoration: none;
+}
+header{
+    width: 100%;
+    height: 50px;
+    background-color:#fff;
+    outline: double;
+    border-radius: 10px;
+    display: flex;
+    justify-content:space-between;
+}
+section{
+    padding: 10px;
+}
+nav > a{
+   color: #000;
+}
+h1{
+    font: normal 200 2rem tahoma;
+    text-align: center;
+}
+.nav-pe , .nav-pc {
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    gap: 10px;
+    width: 30%;
+    height: 50px;
+    font: normal 200 1.5rem tahoma;
+}
+.nav-pe{
+    display:flex;
+}
+.nav-pc{
+    display: none;
+}
+.logo{
+    width: 100%;
+    font: italic 200 1.5rem tahoma;
+}
+.hero{
+    width: 100%;
+    height: 250px;
+    outline: double;
+    border-radius: 10px;
+    box-shadow: 8px 8px gray;
+}
+.all-box{
+    display: flex;
+    justify-content: space-between;
+}
+.box{
+    width: 30%;
+    height: 200px;
+    border-radius: 10px;
+    outline: double;
+    box-shadow: 8px 8px gray;
+}
+.blog-r , .blog-l{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-shrink: 1;
+    width: 100%;
+    height: 250px;
+    outline: double;
+    border-radius: 10px;
+    box-shadow: 8px 8px gray;
+}
+.blog-img{
+    flex-shrink: 1;
+    margin: 4px;
+    width: 248px;
+    height: 242px;
+    outline:double;
+    border-radius: 10px;
+}
+.blog-title{
+    flex-shrink: 6;
+    margin: 4px;
+}
